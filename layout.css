@@ -1,0 +1,78 @@
+.omklubben-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.omklubben-tekst {
+  width: 50%;
+}
+
+.omklubben-billeder {
+  width: 50%;
+}
+
+.omklubben-billeder img {
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.hold-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.hold-tekst {
+  width: 50%;
+}
+
+.hold-billeder {
+  width: 50%;
+}
+.hold-billeder {
+  width: 50%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.hold-billeder img {
+  width: 100%;
+  height: auto;
+}
+.hold-billeder img:last-child {
+  grid-column: span 2;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+@media (max-width: 800px) {
+  .omklubben-container {
+    flex-direction: column;
+  }
+
+  .hold-container {
+    flex-direction: column;
+  }
+
+  .omklubben-tekst,
+  .omklubben-billeder,
+  .hold-tekst,
+  .hold-billeder {
+    width: 100%;
+  }
+
+  .menu nav {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
